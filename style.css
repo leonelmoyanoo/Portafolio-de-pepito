@@ -1,0 +1,41 @@
+:root{
+    --primary-color: #961AC7;
+    --secondary-color: #C71AA1;
+    --background:#961ac757;
+}
+*{
+    margin: 0px;
+    color: black !important;
+}
+body{
+    background-color: var(--background);
+}
+header, main, section, footer, .card{
+    border: 1px black solid;
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+h1{
+    color: var(--primary-color);
+}
+p{
+    color: var(--secondary-color);
+}
+
+#skills{
+    height: 30%;
+    width: 50%;
+
+}
+#skills .card{
+    width: 100px;
+    height: 200px;
+}
+#skills .card img{
+    height: 50%;
+    height: 50%;
+}
+
